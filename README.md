@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 733 · **Forks**: 37 · **Open issues**: 762 · **Contributors**: 26
+- **Stars**: 733 · **Forks**: 38 · **Open issues**: 772 · **Contributors**: 26
 
 ## Totals (cumulative)
 
-- **Releases**: 41 · **Merged PRs**: 2875 · **Open PRs**: 3 · **Closed issues**: 694 · **Open issues**: 68 · **Commits**: 5923
+- **Releases**: 41 · **Merged PRs**: 2875 · **Open PRs**: 4 · **Closed issues**: 694 · **Open issues**: 78 · **Commits**: 5923
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 0 | 189 | 0 | 22 | 27 | 192 |
-| last60d | 2026-09-29 | 0 | 285 | 0 | 22 | 27 | 287 |
-| 90d | 2026-08-30 | 0 | 381 | 0 | 22 | 28 | 390 |
-| last180d | 2026-06-01 | 0 | 912 | 0 | 23 | 32 | 912 |
-| 360d | 2025-12-03 | 1 | 1243 | 0 | 40 | 36 | 1240 |
-| last720d | 2024-12-08 | 1 | 1366 | 0 | 45 | 36 | 1365 |
+| 30d | 2026-10-30 | 0 | 188 | 1 | 22 | 37 | 164 |
+| last60d | 2026-09-30 | 0 | 281 | 1 | 22 | 37 | 264 |
+| 90d | 2026-08-31 | 0 | 378 | 1 | 22 | 38 | 362 |
+| last180d | 2026-06-02 | 0 | 912 | 1 | 23 | 42 | 866 |
+| 360d | 2025-12-04 | 1 | 1243 | 1 | 40 | 46 | 1240 |
+| last720d | 2024-12-09 | 1 | 1366 | 1 | 45 | 46 | 1365 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for moe lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T07:28:30Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T06:59:55Z._
