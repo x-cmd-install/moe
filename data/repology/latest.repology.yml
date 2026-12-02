@@ -1,14 +1,42 @@
+- repo: stalix_dev
+  srcname: bin/moe
+  binname: bin/moe
+  visiblename: bin/moe
+  version: "1.16"
+  origversion: null
+  status: newest
+  maintainers:
+    - anton@samokhvalov.xyz
+  categories:
+    - bin
+- repo: stalix
+  srcname: bin/moe
+  binname: bin/moe
+  visiblename: bin/moe
+  version: "1.16"
+  origversion: null
+  status: newest
+  maintainers:
+    - anton@samokhvalov.xyz
+  categories:
+    - bin
 - repo: aix_osp
   srcname: moe
   visiblename: moe
-  version: "1.5"
-  origversion: 1.5-1
-  status: legacy
+  version: "1.10"
+  origversion: 1.10-1
+  status: outdated
 - repo: aix_osp
   srcname: moe
   visiblename: moe
   version: "1.4"
   origversion: 1.4-1
+  status: legacy
+- repo: aix_osp
+  srcname: moe
+  visiblename: moe
+  version: "1.5"
+  origversion: 1.5-1
   status: legacy
 - repo: aix_osp
   srcname: moe
@@ -34,12 +62,6 @@
   version: "1.9"
   origversion: 1.9-1
   status: legacy
-- repo: aix_osp
-  srcname: moe
-  visiblename: moe
-  version: "1.10"
-  origversion: 1.10-1
-  status: outdated
 - repo: alpine_edge
   subrepo: testing
   srcname: moe
@@ -94,16 +116,16 @@
     - bunder@aur
   licenses:
     - GPL
-- repo: fedora_39
-  subrepo: release
+- repo: fedora_40
+  subrepo: updates
   srcname: moe
   binnames:
     - moe
     - moe-debuginfo
     - moe-debugsource
   visiblename: moe
-  version: "1.13"
-  origversion: 1.13-3.fc39
+  version: "1.15"
+  origversion: 1.15-1.fc40
   status: outdated
   summary: A powerful clean text editor
   licenses:
@@ -121,22 +143,6 @@
   version: "1.14"
   origversion: 1.14-2.fc40
   status: legacy
-  summary: A powerful clean text editor
-  licenses:
-    - GPL-3.0-or-later
-  categories:
-    - Unspecified
-- repo: fedora_40
-  subrepo: updates
-  srcname: moe
-  binnames:
-    - moe
-    - moe-debuginfo
-    - moe-debugsource
-  visiblename: moe
-  version: "1.15"
-  origversion: 1.15-1.fc40
-  status: outdated
   summary: A powerful clean text editor
   licenses:
     - GPL-3.0-or-later
@@ -550,28 +556,6 @@
   version: "1.16"
   origversion: 1.16-1
   status: newest
-- repo: stalix
-  srcname: bin/moe
-  binname: bin/moe
-  visiblename: bin/moe
-  version: "1.16"
-  origversion: null
-  status: newest
-  maintainers:
-    - anton@samokhvalov.xyz
-  categories:
-    - bin
-- repo: stalix_dev
-  srcname: bin/moe
-  binname: bin/moe
-  visiblename: bin/moe
-  version: "1.16"
-  origversion: null
-  status: newest
-  maintainers:
-    - anton@samokhvalov.xyz
-  categories:
-    - bin
 - repo: t2
   srcname: moe
   visiblename: moe
