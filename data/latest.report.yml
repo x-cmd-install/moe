@@ -2,15 +2,15 @@ about:
   description: "A command line based editor inspired by Vim. Written in Nim."
   license: GPL-3.0
   homepage: https://editor.moe
-  head: e20c49e
+  head: e1c297c
   archived: false
   latestVersion: "v0.4.0"
   latestRelease: "v0.4.0"
   latestPrerelease: ""
-  collectedAt: 2026-12-02T21:17:31Z
+  collectedAt: 2026-12-04T00:51:29Z
 timeline:
   created: 2017-08-06
-  lastCommit: 2026-12-02
+  lastCommit: 2026-12-03
   lastVersion: 2026-02-12
   lastRelease: 2026-02-12
   lastPrerelease: 
@@ -20,82 +20,82 @@ popularity:
   fork: 39
   release: 41
   contributor: 28
-  pullRequest: 2932
+  pullRequest: 2945
   issue: 784
 language:
-  Nim: 15278305
+  Nim: 15238807
   Vim Script: 11689
   Shell: 453
-totalBytes: 15290447
+totalBytes: 15250949
 recent:
   last30d:
-    since: 2026-11-02
+    since: 2026-11-04
     release: 0
-    mergedPR: 205
-    openPR: 0
-    closedIssue: 33
-    openIssue: 38
-    commit: 196
-  last60d:
-    since: 2026-10-03
-    release: 0
-    mergedPR: 303
-    openPR: 0
-    closedIssue: 33
-    openIssue: 38
-    commit: 296
-  last90d:
-    since: 2026-09-03
-    release: 0
-    mergedPR: 397
-    openPR: 0
-    closedIssue: 33
-    openIssue: 38
-    commit: 394
-  last180d:
-    since: 2026-06-05
-    release: 0
-    mergedPR: 930
+    mergedPR: 211
     openPR: 0
     closedIssue: 34
-    openIssue: 43
-    commit: 898
+    openIssue: 36
+    commit: 209
+  last60d:
+    since: 2026-10-05
+    release: 0
+    mergedPR: 310
+    openPR: 0
+    closedIssue: 34
+    openIssue: 37
+    commit: 309
+  last90d:
+    since: 2026-09-05
+    release: 0
+    mergedPR: 405
+    openPR: 0
+    closedIssue: 34
+    openIssue: 37
+    commit: 407
+  last180d:
+    since: 2026-06-07
+    release: 0
+    mergedPR: 928
+    openPR: 0
+    closedIssue: 35
+    openIssue: 42
+    commit: 911
   last360d:
-    since: 2025-12-07
+    since: 2025-12-09
     release: 1
-    mergedPR: 1275
+    mergedPR: 1288
     openPR: 0
-    closedIssue: 51
-    openIssue: 47
-    commit: 1272
+    closedIssue: 52
+    openIssue: 46
+    commit: 1285
   last720d:
-    since: 2024-12-12
+    since: 2024-12-14
     release: 1
-    mergedPR: 1397
+    mergedPR: 1410
     openPR: 0
-    closedIssue: 56
-    openIssue: 47
-    commit: 1396
+    closedIssue: 57
+    openIssue: 46
+    commit: 1409
 total:
   release: 41
-  mergedPR: 2907
-  openPR: 3
-  closedIssue: 705
-  openIssue: 79
-  commit: 5955
+  mergedPR: 2920
+  openPR: 0
+  closedIssue: 706
+  openIssue: 78
+  commit: 5968
 ---
 path: /home/runner/.x-repo/github.com/fox0430/moe
-collectedAt: 2026-12-02T21:17:39Z
+collectedAt: 2026-12-04T00:51:35Z
 loc:
   Nim:
-    code: 313034
-    comments: 46884
-    blanks: 54046
-    files: 702
+    code: 311878
+    comments: 46888
+    blanks: 53163
+    files: 708
   Toml:
-    code: 1454
+    code: 1458
     comments: 420
-    blanks: 552
+    blanks: 553
     files: 8
   VimScript:
     code: 270
@@ -119,14 +119,14 @@ loc:
     files: 1
   Markdown:
     code: 0
-    comments: 3863
-    blanks: 958
+    comments: 3877
+    blanks: 961
     files: 9
 total:
-  code: 314977
-  comments: 51200
-  blanks: 55606
-  files: 723
+  code: 313825
+  comments: 51218
+  blanks: 54727
+  files: 729
 ---
 date: "2026-11-30"
 repo:
