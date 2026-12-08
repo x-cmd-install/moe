@@ -1,139 +1,3 @@
-- repo: hpux_11_31
-  subrepo: ia64_64
-  srcname: moe
-  binname: moe
-  visiblename: moe
-  version: "1.16"
-  origversion: null
-  status: newest
-- repo: hpux_11_31
-  subrepo: ia64_64
-  srcname: moe
-  binname: moe
-  visiblename: moe
-  version: "1.9"
-  origversion: null
-  status: legacy
-- repo: aix_osp
-  srcname: moe
-  visiblename: moe
-  version: "1.7"
-  origversion: 1.7-1
-  status: legacy
-- repo: aix_osp
-  srcname: moe
-  visiblename: moe
-  version: "1.8"
-  origversion: 1.8-1
-  status: legacy
-- repo: aix_osp
-  srcname: moe
-  visiblename: moe
-  version: "1.9"
-  origversion: 1.9-1
-  status: legacy
-- repo: hpux_11_31
-  subrepo: hppa_32
-  srcname: moe
-  binname: moe
-  visiblename: moe
-  version: "1.9"
-  origversion: null
-  status: legacy
-- repo: hpux_11_31
-  subrepo: ia64_32
-  srcname: moe
-  binname: moe
-  visiblename: moe
-  version: "1.9"
-  origversion: null
-  status: legacy
-- repo: hpux_11_31
-  subrepo: ia64_64
-  srcname: moe
-  binname: moe
-  visiblename: moe
-  version: "1.10"
-  origversion: null
-  status: legacy
-- repo: aix_osp
-  srcname: moe
-  visiblename: moe
-  version: "1.10"
-  origversion: 1.10-1
-  status: outdated
-- repo: aix_osp
-  srcname: moe
-  visiblename: moe
-  version: "1.4"
-  origversion: 1.4-1
-  status: legacy
-- repo: aix_osp
-  srcname: moe
-  visiblename: moe
-  version: "1.5"
-  origversion: 1.5-1
-  status: legacy
-- repo: aix_osp
-  srcname: moe
-  visiblename: moe
-  version: "1.6"
-  origversion: 1.6-1
-  status: legacy
-- repo: alpine_edge
-  subrepo: testing
-  srcname: moe
-  binname: moe
-  visiblename: moe
-  version: "1.14"
-  origversion: 1.14-r0
-  status: outdated
-  summary: powerful and user-friendly text editor
-  maintainers:
-    - aklitzing@gmail.com
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_edge
-  subrepo: testing
-  srcname: moe
-  binname: moe-doc
-  visiblename: moe-doc
-  version: "1.14"
-  origversion: 1.14-r0
-  status: outdated
-  summary: powerful and user-friendly text editor (documentation)
-  maintainers:
-    - aklitzing@gmail.com
-  licenses:
-    - GPL-2.0-or-later
-- repo: altsisyphus
-  srcname: moe
-  binnames:
-    - moe
-    - moe-debuginfo
-  visiblename: moe
-  version: "1.16"
-  origversion: 1.16-alt1
-  status: newest
-  summary: A Text Editor
-  maintainers:
-    - mike@altlinux.org
-  licenses:
-    - GPL-2.0-or-later
-  categories:
-    - Editors
-- repo: aur
-  srcname: moe
-  binname: moe
-  visiblename: moe
-  version: "1.14"
-  origversion: 1.14-1
-  status: outdated
-  summary: A powerful, 8-bit clean, text editor. Supports ISO-8859-15 and ASCII.
-  maintainers:
-    - bunder@aur
-  licenses:
-    - GPL
 - repo: fedora_40
   subrepo: release
   srcname: moe
@@ -150,17 +14,15 @@
     - GPL-3.0-or-later
   categories:
     - Unspecified
-- repo: fedora_40
-  subrepo: updates
+- repo: fedora_41
+  subrepo: release
   srcname: moe
   binnames:
     - moe
-    - moe-debuginfo
-    - moe-debugsource
   visiblename: moe
-  version: "1.15"
-  origversion: 1.15-1.fc40
-  status: outdated
+  version: "1.14"
+  origversion: 1.14-3.fc41
+  status: legacy
   summary: A powerful clean text editor
   licenses:
     - GPL-3.0-or-later
@@ -175,20 +37,6 @@
   version: "1.15"
   origversion: 1.15-1.fc41
   status: outdated
-  summary: A powerful clean text editor
-  licenses:
-    - GPL-3.0-or-later
-  categories:
-    - Unspecified
-- repo: fedora_41
-  subrepo: release
-  srcname: moe
-  binnames:
-    - moe
-  visiblename: moe
-  version: "1.14"
-  origversion: 1.14-3.fc41
-  status: legacy
   summary: A powerful clean text editor
   licenses:
     - GPL-3.0-or-later
@@ -319,6 +167,46 @@
   binname: moe
   visiblename: moe
   version: "1.5"
+  origversion: null
+  status: legacy
+- repo: hpux_11_31
+  subrepo: hppa_32
+  srcname: moe
+  binname: moe
+  visiblename: moe
+  version: "1.9"
+  origversion: null
+  status: legacy
+- repo: hpux_11_31
+  subrepo: ia64_32
+  srcname: moe
+  binname: moe
+  visiblename: moe
+  version: "1.9"
+  origversion: null
+  status: legacy
+- repo: hpux_11_31
+  subrepo: ia64_64
+  srcname: moe
+  binname: moe
+  visiblename: moe
+  version: "1.10"
+  origversion: null
+  status: legacy
+- repo: hpux_11_31
+  subrepo: ia64_64
+  srcname: moe
+  binname: moe
+  visiblename: moe
+  version: "1.16"
+  origversion: null
+  status: newest
+- repo: hpux_11_31
+  subrepo: ia64_64
+  srcname: moe
+  binname: moe
+  visiblename: moe
+  version: "1.9"
   origversion: null
   status: legacy
 - repo: liguros_stable
@@ -613,3 +501,115 @@
   summary: Console text editor for ISO-8859 and ASCII
   categories:
     - Editors
+- repo: aix_osp
+  srcname: moe
+  visiblename: moe
+  version: "1.10"
+  origversion: 1.10-1
+  status: outdated
+- repo: aix_osp
+  srcname: moe
+  visiblename: moe
+  version: "1.4"
+  origversion: 1.4-1
+  status: legacy
+- repo: aix_osp
+  srcname: moe
+  visiblename: moe
+  version: "1.5"
+  origversion: 1.5-1
+  status: legacy
+- repo: aix_osp
+  srcname: moe
+  visiblename: moe
+  version: "1.6"
+  origversion: 1.6-1
+  status: legacy
+- repo: aix_osp
+  srcname: moe
+  visiblename: moe
+  version: "1.7"
+  origversion: 1.7-1
+  status: legacy
+- repo: aix_osp
+  srcname: moe
+  visiblename: moe
+  version: "1.8"
+  origversion: 1.8-1
+  status: legacy
+- repo: aix_osp
+  srcname: moe
+  visiblename: moe
+  version: "1.9"
+  origversion: 1.9-1
+  status: legacy
+- repo: alpine_edge
+  subrepo: testing
+  srcname: moe
+  binname: moe
+  visiblename: moe
+  version: "1.14"
+  origversion: 1.14-r0
+  status: outdated
+  summary: powerful and user-friendly text editor
+  maintainers:
+    - aklitzing@gmail.com
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_edge
+  subrepo: testing
+  srcname: moe
+  binname: moe-doc
+  visiblename: moe-doc
+  version: "1.14"
+  origversion: 1.14-r0
+  status: outdated
+  summary: powerful and user-friendly text editor (documentation)
+  maintainers:
+    - aklitzing@gmail.com
+  licenses:
+    - GPL-2.0-or-later
+- repo: altsisyphus
+  srcname: moe
+  binnames:
+    - moe
+    - moe-debuginfo
+  visiblename: moe
+  version: "1.16"
+  origversion: 1.16-alt1
+  status: newest
+  summary: A Text Editor
+  maintainers:
+    - mike@altlinux.org
+  licenses:
+    - GPL-2.0-or-later
+  categories:
+    - Editors
+- repo: aur
+  srcname: moe
+  binname: moe
+  visiblename: moe
+  version: "1.14"
+  origversion: 1.14-1
+  status: outdated
+  summary: A powerful, 8-bit clean, text editor. Supports ISO-8859-15 and ASCII.
+  maintainers:
+    - bunder@aur
+  licenses:
+    - GPL
+- repo: fedora_40
+  subrepo: updates
+  srcname: moe
+  binnames:
+    - moe
+    - moe-debuginfo
+    - moe-debugsource
+  visiblename: moe
+  version: "1.15"
+  origversion: 1.15-1.fc40
+  status: outdated
+  summary: A powerful clean text editor
+  licenses:
+    - GPL-3.0-or-later
+  categories:
+    - Unspecified
