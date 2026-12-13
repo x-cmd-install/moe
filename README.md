@@ -14,11 +14,11 @@ x install moe
 
 ## Code insight
 
-Total: **323,686** lines of code across **746** files in the top 5 languages.
+Total: **328,910** lines of code across **750** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Nim | 321,940 | 48,483 | 53,880 | 735 |
+| Nim | 327,164 | 49,143 | 54,399 | 739 |
 | Toml | 1,461 | 423 | 554 | 8 |
 | VimScript | 270 | 0 | 0 | 1 |
 | Sh | 10 | 4 | 3 | 1 |
@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.4.0` (2026-02-12)
-- **Last commit**: 2026-12-12
+- **Last commit**: 2026-12-13
 
 ## Popularity
 
@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 41 · **Merged PRs**: 2997 · **Open PRs**: 0 · **Closed issues**: 716 · **Open issues**: 79 · **Commits**: 6045
+- **Releases**: 41 · **Merged PRs**: 3015 · **Open PRs**: 0 · **Closed issues**: 716 · **Open issues**: 79 · **Commits**: 6063
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 254 | 0 | 33 | 37 | 257 |
-| last60d | 2026-10-13 | 0 | 363 | 0 | 44 | 38 | 363 |
-| 90d | 2026-09-13 | 0 | 459 | 0 | 44 | 38 | 461 |
-| last180d | 2026-06-15 | 0 | 943 | 0 | 45 | 41 | 949 |
-| 360d | 2025-12-17 | 1 | 1364 | 0 | 62 | 47 | 1361 |
-| last720d | 2024-12-22 | 1 | 1485 | 0 | 67 | 47 | 1484 |
+| 30d | 2026-11-13 | 0 | 266 | 0 | 33 | 37 | 222 |
+| last60d | 2026-10-14 | 0 | 379 | 0 | 44 | 38 | 356 |
+| 90d | 2026-09-14 | 0 | 473 | 0 | 44 | 38 | 457 |
+| last180d | 2026-06-16 | 0 | 958 | 0 | 45 | 41 | 928 |
+| 360d | 2025-12-18 | 1 | 1382 | 0 | 62 | 47 | 1378 |
+| last720d | 2024-12-23 | 1 | 1503 | 0 | 67 | 47 | 1502 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for moe lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T14:34:40Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T13:02:09Z._
