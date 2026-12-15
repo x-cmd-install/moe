@@ -14,12 +14,12 @@ x install moe
 
 ## Code insight
 
-Total: **330,611** lines of code across **754** files in the top 5 languages.
+Total: **334,449** lines of code across **756** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Nim | 328,865 | 49,391 | 54,581 | 743 |
-| Toml | 1,461 | 423 | 554 | 8 |
+| Nim | 332,702 | 49,710 | 54,944 | 745 |
+| Toml | 1,462 | 423 | 554 | 8 |
 | VimScript | 270 | 0 | 0 | 1 |
 | Sh | 10 | 4 | 3 | 1 |
 | ForgeConfig | 4 | 0 | 0 | 1 |
@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.4.0` (2026-02-12)
-- **Last commit**: 2026-12-13
+- **Last commit**: 2026-12-15
 
 ## Popularity
 
-- **Stars**: 734 · **Forks**: 40 · **Open issues**: 795 · **Contributors**: 28
+- **Stars**: 734 · **Forks**: 40 · **Open issues**: 797 · **Contributors**: 28
 
 ## Totals (cumulative)
 
-- **Releases**: 41 · **Merged PRs**: 3021 · **Open PRs**: 0 · **Closed issues**: 716 · **Open issues**: 79 · **Commits**: 6069
+- **Releases**: 41 · **Merged PRs**: 3038 · **Open PRs**: 1 · **Closed issues**: 718 · **Open issues**: 79 · **Commits**: 6086
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 263 | 0 | 32 | 37 | 228 |
-| last60d | 2026-10-15 | 0 | 383 | 0 | 44 | 38 | 362 |
-| 90d | 2026-09-15 | 0 | 478 | 0 | 44 | 38 | 463 |
-| last180d | 2026-06-17 | 0 | 961 | 0 | 45 | 41 | 934 |
-| 360d | 2025-12-19 | 1 | 1388 | 0 | 62 | 47 | 1384 |
-| last720d | 2024-12-24 | 1 | 1508 | 0 | 67 | 47 | 1508 |
+| 30d | 2026-11-15 | 0 | 272 | 1 | 33 | 37 | 245 |
+| last60d | 2026-10-16 | 0 | 397 | 1 | 46 | 38 | 379 |
+| 90d | 2026-09-16 | 0 | 495 | 1 | 46 | 38 | 480 |
+| last180d | 2026-06-18 | 0 | 977 | 1 | 47 | 41 | 951 |
+| 360d | 2025-12-20 | 1 | 1405 | 1 | 64 | 47 | 1401 |
+| last720d | 2024-12-25 | 1 | 1525 | 1 | 69 | 47 | 1524 |
 
 ## Distribution status
 
@@ -86,4 +86,4 @@ Install metadata for moe lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T13:43:37Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T19:19:41Z._
