@@ -14,11 +14,11 @@ x install moe
 
 ## Code insight
 
-Total: **334,449** lines of code across **756** files in the top 5 languages.
+Total: **334,427** lines of code across **756** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Nim | 332,702 | 49,710 | 54,944 | 745 |
+| Nim | 332,680 | 49,719 | 54,949 | 745 |
 | Toml | 1,462 | 423 | 554 | 8 |
 | VimScript | 270 | 0 | 0 | 1 |
 | Sh | 10 | 4 | 3 | 1 |
@@ -51,31 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 41 · **Merged PRs**: 3038 · **Open PRs**: 1 · **Closed issues**: 718 · **Open issues**: 79 · **Commits**: 6086
+- **Releases**: 41 · **Merged PRs**: 3039 · **Open PRs**: 0 · **Closed issues**: 718 · **Open issues**: 79 · **Commits**: 6087
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 272 | 1 | 33 | 37 | 245 |
-| last60d | 2026-10-16 | 0 | 397 | 1 | 46 | 38 | 379 |
-| 90d | 2026-09-16 | 0 | 495 | 1 | 46 | 38 | 480 |
-| last180d | 2026-06-18 | 0 | 977 | 1 | 47 | 41 | 951 |
-| 360d | 2025-12-20 | 1 | 1405 | 1 | 64 | 47 | 1401 |
-| last720d | 2024-12-25 | 1 | 1525 | 1 | 69 | 47 | 1524 |
-
-## Distribution status
-
-Reported by **56** distros on [repology.org](https://repology.org/project/moe). **25** are ✅ on the latest upstream release, **15** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `1.16` | ✅ latest |
-| Fedora rawhide | `1.16` | ✅ latest |
-| Nix unstable | `1.16` | ✅ latest |
-| Void | `1.16` | ✅ latest |
-| Alpine edge | `1.14` | ⚠️ outdated |
-| openSUSE Tumbleweed | `1.16` | ✅ latest |
+| 30d | 2026-11-16 | 0 | 265 | 0 | 32 | 37 | 246 |
+| last60d | 2026-10-17 | 0 | 390 | 0 | 46 | 38 | 380 |
+| 90d | 2026-09-17 | 0 | 488 | 0 | 46 | 38 | 481 |
+| last180d | 2026-06-19 | 0 | 976 | 0 | 47 | 41 | 952 |
+| 360d | 2025-12-21 | 1 | 1406 | 0 | 64 | 47 | 1402 |
+| last720d | 2024-12-26 | 1 | 1526 | 0 | 69 | 47 | 1525 |
 
 ## Improve this data
 
@@ -86,4 +73,4 @@ Install metadata for moe lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T19:19:41Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T11:41:03Z._
