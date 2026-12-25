@@ -14,12 +14,12 @@ x install moe
 
 ## Code insight
 
-Total: **355,529** lines of code across **778** files in the top 5 languages.
+Total: **357,665** lines of code across **782** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Nim | 353,565 | 51,313 | 56,633 | 766 |
-| Toml | 1,679 | 449 | 607 | 9 |
+| Nim | 355,479 | 51,457 | 56,844 | 769 |
+| Toml | 1,901 | 497 | 663 | 10 |
 | VimScript | 270 | 0 | 0 | 1 |
 | Sh | 10 | 4 | 3 | 1 |
 | ForgeConfig | 4 | 0 | 0 | 1 |
@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.4.0` (2026-02-12)
-- **Last commit**: 2026-12-24
+- **Last commit**: 2026-12-25
 
 ## Popularity
 
@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 41 · **Merged PRs**: 3092 · **Open PRs**: 1 · **Closed issues**: 727 · **Open issues**: 77 · **Commits**: 6140
+- **Releases**: 41 · **Merged PRs**: 3100 · **Open PRs**: 0 · **Closed issues**: 728 · **Open issues**: 76 · **Commits**: 6148
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 245 | 1 | 23 | 26 | 227 |
-| last60d | 2026-10-25 | 0 | 413 | 1 | 53 | 38 | 411 |
-| 90d | 2026-09-25 | 0 | 519 | 1 | 53 | 38 | 510 |
-| last180d | 2026-06-27 | 0 | 978 | 1 | 54 | 41 | 967 |
-| 360d | 2025-12-29 | 1 | 1458 | 1 | 70 | 47 | 1455 |
-| last720d | 2025-01-03 | 1 | 1577 | 1 | 76 | 47 | 1576 |
+| 30d | 2026-11-25 | 0 | 241 | 0 | 18 | 24 | 235 |
+| last60d | 2026-10-26 | 0 | 419 | 0 | 54 | 37 | 419 |
+| 90d | 2026-09-26 | 0 | 520 | 0 | 54 | 37 | 518 |
+| last180d | 2026-06-28 | 0 | 981 | 0 | 55 | 40 | 975 |
+| 360d | 2025-12-30 | 1 | 1466 | 0 | 71 | 46 | 1463 |
+| last720d | 2025-01-04 | 1 | 1585 | 0 | 77 | 46 | 1584 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for moe lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T05:47:57Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T05:38:15Z._
