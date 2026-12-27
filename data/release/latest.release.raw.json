@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/fox0430/moe/releases/285903695",
-  "assets_url": "https://api.github.com/repos/fox0430/moe/releases/285903695/assets",
-  "upload_url": "https://uploads.github.com/repos/fox0430/moe/releases/285903695/assets{?name,label}",
-  "html_url": "https://github.com/fox0430/moe/releases/tag/v0.4.0",
-  "id": 285903695,
+  "url": "https://api.github.com/repos/fox0430/moe/releases/498633586",
+  "assets_url": "https://api.github.com/repos/fox0430/moe/releases/498633586/assets",
+  "upload_url": "https://uploads.github.com/repos/fox0430/moe/releases/498633586/assets{?name,label}",
+  "html_url": "https://github.com/fox0430/moe/releases/tag/v0.5.0",
+  "id": 498633586,
   "author": {
     "login": "fox0430",
     "id": 15966436,
@@ -25,32 +25,32 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOBe4NpM4RCotP",
-  "tag_name": "v0.4.0",
+  "node_id": "RE_kwDOBe4NpM4duIty",
+  "tag_name": "v0.5.0",
   "target_commitish": "develop",
-  "name": "v0.4.0",
+  "name": "v0.5.0",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-02-12T23:01:13Z",
-  "updated_at": "2026-02-12T23:07:34Z",
-  "published_at": "2026-02-12T23:07:34Z",
+  "created_at": "2026-12-26T16:44:23Z",
+  "updated_at": "2026-12-26T16:45:32Z",
+  "published_at": "2026-12-26T16:45:32Z",
   "assets": [
 
   ],
-  "tarball_url": "https://api.github.com/repos/fox0430/moe/tarball/v0.4.0",
-  "zipball_url": "https://api.github.com/repos/fox0430/moe/zipball/v0.4.0",
-  "body": "The last version based on Ncurses\r\n\r\nFull Changelog: https://github.com/fox0430/moe/compare/v0.3.0...v0.4.0",
+  "tarball_url": "https://api.github.com/repos/fox0430/moe/tarball/v0.5.0",
+  "zipball_url": "https://api.github.com/repos/fox0430/moe/zipball/v0.5.0",
+  "body": "v0.5.0 has been redesigned and rewritten from the ground up on top of [Celina](https://github.com/fox0430/celina).",
   "reactions": {
-    "url": "https://api.github.com/repos/fox0430/moe/releases/285903695/reactions",
-    "total_count": 1,
+    "url": "https://api.github.com/repos/fox0430/moe/releases/498633586/reactions",
+    "total_count": 2,
     "+1": 0,
     "-1": 0,
     "laugh": 0,
     "hooray": 0,
     "confused": 0,
-    "heart": 1,
-    "rocket": 0,
-    "eyes": 0
+    "heart": 0,
+    "rocket": 1,
+    "eyes": 1
   }
 }
