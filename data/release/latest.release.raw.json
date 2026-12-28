@@ -43,14 +43,14 @@
   "body": "v0.5.0 has been redesigned and rewritten from the ground up on top of [Celina](https://github.com/fox0430/celina).",
   "reactions": {
     "url": "https://api.github.com/repos/fox0430/moe/releases/498633586/reactions",
-    "total_count": 2,
+    "total_count": 3,
     "+1": 0,
     "-1": 0,
     "laugh": 0,
     "hooray": 0,
     "confused": 0,
     "heart": 0,
-    "rocket": 1,
+    "rocket": 2,
     "eyes": 1
   }
 }
