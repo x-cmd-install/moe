@@ -14,11 +14,11 @@ x install moe
 
 ## Code insight
 
-Total: **374,504** lines of code across **820** files in the top 5 languages.
+Total: **374,451** lines of code across **818** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Nim | 372,015 | 53,381 | 58,532 | 807 |
+| Nim | 371,962 | 53,314 | 58,465 | 805 |
 | Toml | 2,204 | 516 | 712 | 10 |
 | VimScript | 270 | 0 | 0 | 1 |
 | Sh | 10 | 4 | 3 | 1 |
@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 42 · **Merged PRs**: 3143 · **Open PRs**: 0 · **Closed issues**: 732 · **Open issues**: 74 · **Commits**: 6191
+- **Releases**: 42 · **Merged PRs**: 3146 · **Open PRs**: 0 · **Closed issues**: 732 · **Open issues**: 74 · **Commits**: 6194
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 1 | 248 | 0 | 10 | 12 | 234 |
-| last60d | 2026-11-01 | 1 | 447 | 0 | 58 | 35 | 441 |
-| 90d | 2026-10-02 | 1 | 542 | 0 | 58 | 35 | 539 |
-| last180d | 2026-07-04 | 1 | 974 | 0 | 59 | 38 | 969 |
-| 360d | 2026-01-05 | 2 | 1509 | 0 | 75 | 44 | 1506 |
-| last720d | 2025-01-10 | 2 | 1624 | 0 | 81 | 44 | 1623 |
+| 30d | 2026-12-02 | 1 | 239 | 0 | 10 | 12 | 237 |
+| last60d | 2026-11-02 | 1 | 444 | 0 | 58 | 35 | 444 |
+| 90d | 2026-10-03 | 1 | 542 | 0 | 58 | 35 | 542 |
+| last180d | 2026-07-05 | 1 | 972 | 0 | 59 | 38 | 972 |
+| 360d | 2026-01-06 | 2 | 1512 | 0 | 75 | 44 | 1509 |
+| last720d | 2025-01-11 | 2 | 1627 | 0 | 81 | 44 | 1626 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for moe lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T05:57:09Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T06:24:25Z._
