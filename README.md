@@ -14,12 +14,12 @@ x install moe
 
 ## Code insight
 
-Total: **374,451** lines of code across **818** files in the top 5 languages.
+Total: **377,516** lines of code across **807** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Nim | 371,962 | 53,314 | 58,465 | 805 |
-| Toml | 2,204 | 516 | 712 | 10 |
+| Nim | 375,027 | 53,207 | 58,552 | 794 |
+| Toml | 2,204 | 495 | 712 | 10 |
 | VimScript | 270 | 0 | 0 | 1 |
 | Sh | 10 | 4 | 3 | 1 |
 | ForgeConfig | 4 | 0 | 0 | 1 |
@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.5.0` (2026-12-26)
-- **Last commit**: 2026-12-31
+- **Last commit**: 2027-01-01
 
 ## Popularity
 
@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 42 · **Merged PRs**: 3146 · **Open PRs**: 0 · **Closed issues**: 732 · **Open issues**: 74 · **Commits**: 6194
+- **Releases**: 42 · **Merged PRs**: 3158 · **Open PRs**: 0 · **Closed issues**: 734 · **Open issues**: 72 · **Commits**: 6206
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 1 | 239 | 0 | 10 | 12 | 237 |
-| last60d | 2026-11-02 | 1 | 444 | 0 | 58 | 35 | 444 |
-| 90d | 2026-10-03 | 1 | 542 | 0 | 58 | 35 | 542 |
-| last180d | 2026-07-05 | 1 | 972 | 0 | 59 | 38 | 972 |
-| 360d | 2026-01-06 | 2 | 1512 | 0 | 75 | 44 | 1509 |
-| last720d | 2025-01-11 | 2 | 1627 | 0 | 81 | 44 | 1626 |
+| 30d | 2026-12-03 | 1 | 238 | 0 | 11 | 11 | 249 |
+| last60d | 2026-11-03 | 1 | 454 | 0 | 60 | 33 | 456 |
+| 90d | 2026-10-04 | 1 | 551 | 0 | 60 | 33 | 554 |
+| last180d | 2026-07-06 | 1 | 982 | 0 | 61 | 36 | 984 |
+| 360d | 2026-01-07 | 2 | 1524 | 0 | 77 | 42 | 1521 |
+| last720d | 2025-01-12 | 2 | 1638 | 0 | 83 | 42 | 1638 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for moe lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T06:24:25Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T05:47:53Z._
